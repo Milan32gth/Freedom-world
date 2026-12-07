@@ -29,7 +29,7 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.m
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 import { getFirestore, doc, setDoc, getDoc, runTransaction, collection, addDoc, query, orderBy, limit, onSnapshot, serverTimestamp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
-const firebaseConfig={apiKey:"AIzaSyDCNKHEJmjpG85bY4H6oOVcnOkGdXU6CXs",authDomain:"freedom-world-677d3.firebaseapp.com",projectId:"freedom-world-677d3",storageBucket:"freedom-world-677d3.firebasestorage.app",messagingSenderId:"626347265038",appId:"1:626347265038:web:b7e843bd0a3639e55a005f",measurementId:"G-QKCPX38HEY"};
+const firebaseConfig={apiKey:"AIzaSyDCNKHEJmjpG85bY4H6oOVcnOkGdXU6CXs",authDomain:"freedom-world-677d3.firebaseapp.com",projectId:"freedom-world-677d3",storageBucket:"freedom-world-677d3.firebasestorage.app",messagingSenderId:"626347265038",appId:"1:626347265038:web:7bfb7efa17604ba05a005f",measurementId:"G-5B63PTNY3Q"};
 const firebaseApp=initializeApp(firebaseConfig),auth=getAuth(firebaseApp),db=getFirestore(firebaseApp);
 let currentUser=null,chatUnsubscribe=null;
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x8dbbd3);scene.fog=new THREE.Fog(0x8dbbd3,100,390);
