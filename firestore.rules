@@ -14,7 +14,7 @@ service cloud.firestore {
       allow create: if signedIn() && request.auth.uid == uid
         && request.resource.data.banned == false
         && request.resource.data.username is string
-        && request.resource.data.username.lower() != "admin1";
+        && request.resource.data.username.matches('(?i)admin1') == false;
       allow update: if signedIn() && request.auth.uid == uid
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(["username"]);
       allow delete: if isAdmin() && uid != request.auth.uid;
@@ -25,7 +25,7 @@ service cloud.firestore {
       allow list: if false;
       allow create: if signedIn() && request.resource.data.uid == request.auth.uid
         && request.resource.data.username is string
-        && request.resource.data.username.lower() != "admin1";
+        && request.resource.data.username.matches('(?i)admin1') == false;
       allow update, delete: if false;
     }
 
